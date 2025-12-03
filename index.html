@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>肌力補給電子報 | W10 作業</title>
+  <style>
+    /* 整體背景顏色（對應講義：修改最上方 table 顏色的概念） */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #111827; /* 深藍灰 */
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif;
+    }
+
+    /* 讓信件主體置中顯示，寬度像Email模板一樣 600px */
+    .email-wrapper {
+      width: 100%;
+      padding: 20px 0;
+    }
+
+    .email-container {
+      width: 600px;
+      max-width: 100%;
+      margin: 0 auto;
+      background-color: #0b1220; /* 主體背景（深色） */
+      color: #e5e7eb;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #1f2937;
+    }
+
+    /* 頂部區塊（對應講義「最上方 table 的顏色 & 文字顏色」） */
+    .email-header {
+      background-color: #f97316; /* 橘色 */
+      color: #111827;           /* 深色文字 */
+      padding: 16px 24px;
+      text-align: center;
+    }
+
+    .email-header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 800;
+    }
+
+    .email-header p {
+      margin: 4px 0 0;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* Hero 圖片 */
+    .hero-img {
+      width: 100%;
+      display: block;
+    }
+
+    /* 內容區塊 */
+    .email-body {
+      padding: 20px 24px 28px;
+    }
+
+    .intro {
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .intro strong {
+      color: #fbbf24; /* 黃色重點字 */
+    }
+
+    /* 商品區塊（用表格模擬Email樣式） */
+    .products-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 10px 0 16px;
+      color: #f9fafb;
+    }
+
+    table.products {
+      width: 100%;
+      border-spacing: 0;
+      border-collapse: collapse;
+    }
+
+    table.products td {
+      width: 50%;
+      vertical-align: top;
+      padding: 10px;
+    }
+
+    .product-box {
+      background-color: #020617; /* 卡片背景 */
+      border-radius: 8px;
+      padding: 10px;
+      border: 1px solid #1e293b;
+    }
+
+    .product-img {
+      width: 100%;
+      display: block;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    .product-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 4px 0;
+      color: #e5e7eb;
+    }
+
+    .product-desc {
+      font-size: 12px;
+      line-height: 1.6;
+      margin: 0 0 8px;
+      color: #9ca3af;
+    }
+
+    /* Read More 按鈕（對應作業：改背景顏色＋變成超連結） */
+    .read-more {
+      display: inline-block;
+      padding: 6px 10px;
+      font-size: 12px;
+      text-decoration: none;
+      border-radius: 999px;
+      font-weight: 700;
+      background-color: #f97316; /* 按鈕背景顏色 */
+      color: #111827;            /* 按鈕文字顏色 */
+    }
+
+    .read-more:hover {
+      background-color: #fb923c;
+    }
+
+    /* 底部區塊（對應講義：最底下 table 背景＋文字顏色＋加粗） */
+    .email-footer {
+      background-color: #020617;  /* 深色底 */
+      color: #9ca3af;
+      padding: 16px 20px;
+      text-align: center;
+      font-size: 12px;
+      border-top: 1px solid #1f2937;
+    }
+
+    .email-footer strong {
+      color: #fbbf24;  /* 黃色粗體 */
+      font-weight: 700;
+    }
+
+    .email-footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="email-container">
+      <!-- 頂部區塊 -->
+      <div class="email-header">
+        <h1>🔥 肌力補給電子報</h1>
+        <p>本週精選健身補給＆器材好物推薦</p>
+      </div>
+
+      <!-- Hero 圖片（封面） -->
+      <img src="images/IMG_0434.jpeg" alt="健身補給封面" class="hero-img">
+
+      <!-- 內文 -->
+      <div class="email-body">
+        <p class="intro">
+          嗨，重訓戰士好！<br>
+          如果你正在衝刺 <strong>肌力成長、體態雕塑</strong>，  
+          適合的蛋白補給和訓練工具可以讓你事半功倍。  
+          以下為你精選四樣健身夥伴，搭配不同訓練目標與生活型態。
+        </p>
+
+        <h2 class="products-title">💪 本週精選健身好物</h2>
+
+        <!-- 商品區塊 2x2 -->
+        <table class="products">
+          <tr>
+            <td>
+              <div class="product-box">
+                <img src="images/IMG_0437.jpeg" alt="高蛋白乳清粉" class="product-img">
+                <p class="product-title">高蛋白乳清粉｜日常訓練必備</p>
+                <p class="product-desc">
+                  每份提供足量蛋白質，低脂配方，適合日常重訓後快速補給。  
+                  搭配規律飲食，有助於維持肌肉量。
+                </p>
+                <a class="read-more" href="https://www.myprotein.com/" target="_blank">
+                  Read More →
+                </a>
+              </div>
+            </td>
+            <td>
+              <div class="product-box">
+                <img src="images/IMG_0438.jpeg" alt="高強度訓練乳清" class="product-img">
+                <p class="product-title">高強度專用乳清｜衝刺增肌期</p>
+                <p class="product-desc">
+                  適合高訓練量時期使用，搭配足夠碳水與睡眠，  
+                  幫助你在熱量盈餘時把養分用在「長肌肉」。
+                </p>
+                <a class="read-more" href="https://tw.iherb.com/" target="_blank">
+                  Read More →
+                </a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="product-box">
+                <img src="images/IMG_0439.jpeg" alt="啞鈴組合" class="product-img">
+                <p class="product-title">可調式啞鈴組｜小空間也能重訓</p>
+                <p class="product-desc">
+                  在家一組搞定肩、胸、背、手臂，多段重量調整，  
+                  對通勤忙碌、無法每天去健身房的人非常友善。
+                </p>
+                <a class="read-more" href="https://shopee.tw/" target="_blank">
+                  Read More →
+                </a>
+              </div>
+            </td>
+            <td>
+              <div class="product-box">
+                <img src="images/IMG_0440.jpeg" alt="訓練輔助工具" class="product-img">
+                <p class="product-title">訓練輔具組｜護腕＋拉力帶</p>
+                <p class="product-desc">
+                  幫助你在拉背、硬舉、推胸時穩定關節與握力，  
+                  降低受傷風險，讓你可以更專注在發力感受。
+                </p>
+                <a class="read-more" href="https://www.decathlon.com.tw/" target="_blank">
+                  Read More →
+                </a>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- 底部區塊 -->
+      <div class="email-footer">
+        <p>
+          <strong>小提醒：</strong>補給品與器材只是輔助，  
+          真正堆疊體態的關鍵仍是飲食、睡眠與持續訓練。
+        </p>
+        <p>
+          若你有任何關於訓練規劃或飲食搭配的問題，  
+          歡迎回信與我們聊聊：<a href="mailto:fitness@example.com">fitness@example.com</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
